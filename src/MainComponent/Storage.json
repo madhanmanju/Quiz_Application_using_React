@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "question": "Which language is used for styling web pages?",
+    "option": ["HTML", "CSS", "Java", "Python"],
+    "correctAnswer": "CSS",
+    "yourAnswer": null
+  },
+  {
+    "id": "2",
+    "question": "Which planet is known as the Red Planet?",
+    "option": ["Earth", "Mars", "Venus", "Jupiter"],
+    "correctAnswer": "Mars",
+    "yourAnswer": null
+  },
+  {
+    "id": "3",
+    "question": "Which company developed React JS?",
+    "option": ["Google", "Microsoft", "Meta", "Amazon"],
+    "correctAnswer": "Meta",
+    "yourAnswer": null
+  },
+  {
+    "id": "4",
+    "question": "What is the capital of India?",
+    "option": ["Mumbai", "Delhi", "Chennai", "Kolkata"],
+    "correctAnswer": "Delhi",
+    "yourAnswer": null
+  },
+  {
+    "id": "5",
+    "question": "Which method is used to print output in Java?",
+    "option": ["System.out.print()", "console.log()", "printf()", "document.write()"],
+    "correctAnswer": "System.out.print()",
+    "yourAnswer": null
+  },
+  {
+    "id": "6",
+    "question": "Which hook is used for state management in React?",
+    "option": ["useEffect", "useRef", "useState", "useContext"],
+    "correctAnswer": "useState",
+    "yourAnswer": null
+  },
+  {
+    "id": "7",
+    "question": "Which data structure follows FIFO?",
+    "option": ["Stack", "Queue", "Array", "Tree"],
+    "correctAnswer": "Queue",
+    "yourAnswer": null
+  },
+  {
+    "id": "8",
+    "question": "Which keyword is used to create a constant in JavaScript?",
+    "option": ["var", "let", "const", "static"],
+    "correctAnswer": "const",
+    "yourAnswer": null
+  },
+  {
+    "id": "9",
+    "question": "Which HTML tag is used to create a hyperlink?",
+    "option": ["<p>", "<h1>", "<a>", "<img>"],
+    "correctAnswer": "<a>",
+    "yourAnswer": null
+  },
+  {
+    "id": "10",
+    "question": "Which database language is used to manage data?",
+    "option": ["Java", "SQL", "Python", "React"],
+    "correctAnswer": "SQL",
+    "yourAnswer": null
+  }
+]
